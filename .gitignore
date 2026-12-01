@@ -1,0 +1,14 @@
+
+# Compiled executable files
+*.exe
+*.dll
+*.obj
+*.o
+*.pdb
+
+# Build directories
+build/
+cmake-build-*/
+
+# IDE files
+.vs/

@@ -1,0 +1,7 @@
+room_id,room_name,capacity,exhibit_id,exhibit_name,category,space_required,visitor_interest
+0,Ancient History,50,1,Ancient Coins,History,5,80
+0,Ancient History,50,2,Stone Sculptures,Art,8,70
+1,Science Gallery,40,3,Solar System Model,Science,10,95
+2,Art Gallery,35,4,Renaissance Paintings,Art,12,90
+3,Technology Hall,60,5,Robotics Display,Technology,15,100
+4,Modern History,45,6,Freedom Movement Archive,History,7,85

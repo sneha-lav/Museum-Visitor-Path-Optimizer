@@ -1,0 +1,50 @@
+{
+  "project": "Project 43: Museum Visitor Path and Exhibit Placement Optimizer",
+  "room_count": 5,
+  "visitor_count": 3,
+  "rooms": [
+    {
+      "id": 0,
+      "name": "Ancient History",
+      "capacity": 50,
+      "exhibits": [
+        {"id": 1, "name": "Ancient Coins", "category": "History", "space": 5, "interest": 80},
+        {"id": 2, "name": "Stone Sculptures", "category": "Art", "space": 8, "interest": 70},
+        {"id": 8, "name": "Egyptian Papyrus Scroll", "category": "History", "space": 6, "interest": 92}
+      ]
+    },
+    {
+      "id": 1,
+      "name": "Science Gallery",
+      "capacity": 40,
+      "exhibits": [
+        {"id": 3, "name": "Solar System Model", "category": "Science", "space": 10, "interest": 95},
+        {"id": 7, "name": "Quantum Optics Bench", "category": "Science", "space": 9, "interest": 88}
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Art Gallery",
+      "capacity": 35,
+      "exhibits": [
+        {"id": 4, "name": "Renaissance Paintings", "category": "Art", "space": 12, "interest": 90}
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Technology Hall",
+      "capacity": 60,
+      "exhibits": [
+        {"id": 5, "name": "Robotics Display", "category": "Technology", "space": 15, "interest": 100}
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Modern History",
+      "capacity": 45,
+      "exhibits": [
+        {"id": 6, "name": "Freedom Movement Archive", "category": "History", "space": 7, "interest": 85}
+      ]
+    }
+  ]
+}
